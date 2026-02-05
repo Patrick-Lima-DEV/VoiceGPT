@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+venv3/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment Variables (NEVER commit .env files with credentials)
+.env
+.env.local
+.env.*.local
+.env.prod
+.env.development.local
+.env.test.local
+
+# Audio Files (Generated during runtime)
+audio_files/*.mp3
+audio_files/*.wav
+audio_files/*.ogg
+
+# Logs
+logs/
+*.log
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Cache
+.cache/
+.pytest_cache/
+.coverage/
+htmlcov/
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Credentials (NEVER commit)
+credentials/
+secrets/
+*.key
+*.pem

@@ -1,0 +1,223 @@
+# 📤 Publicar no GitHub
+
+Guia passo a passo para publicar seu projeto DIO Voz no GitHub.
+
+## 1️⃣ Criar Repositório no GitHub
+
+1. Acesse https://github.com/new
+2. Nome: `dio_voz` (ou seu nome preferido)
+3. Descrição: "Conversação por voz multi-idiomas com IA"
+4. Selecione **Public** (para portfólio)
+5. **NÃO** adicione README, .gitignore ou license (já temos)
+6. Clique **Create repository**
+
+## 2️⃣ Inicializar Git Localmente
+
+```bash
+cd "c:\Users\usuar\Área de Trabalho\dio_voz"
+
+# Inicializar repositório
+git init
+
+# Adicionar origin (substitua SEU_USUARIO e SEU_REPO)
+git remote add origin https://github.com/SEU_USUARIO/dio_voz.git
+
+# Verificar
+git remote -v
+```
+
+## 3️⃣ Configurar Git (primeira vez)
+
+```bash
+git config --global user.name "Seu Nome"
+git config --global user.email "seu@email.com"
+```
+
+## 4️⃣ Adicionar Arquivos
+
+```bash
+# Adicionar todos os arquivos
+git add .
+
+# Verificar o que será commitado
+git status
+
+# Commit inicial
+git commit -m "Initial commit: DIO Voz - Voice conversation with AI"
+```
+
+## 5️⃣ Enviar para GitHub
+
+```bash
+# Se a branch padrão for 'main'
+git branch -M main
+
+# Push
+git push -u origin main
+```
+
+## 6️⃣ Adicionar Tópicos no GitHub
+
+No repositório do GitHub, clique em "About" e adicione tópicos:
+- `python`
+- `ai`
+- `voice-conversation`
+- `chatgpt`
+- `whisper`
+- `gtts`
+- `multi-language`
+- `dio`
+
+## 7️⃣ Adicionar Badge ao README (Opcional)
+
+No início do `README.md`, adicione:
+
+```markdown
+[![Tests](https://github.com/SEU_USUARIO/dio_voz/actions/workflows/tests.yml/badge.svg)](https://github.com/SEU_USUARIO/dio_voz/actions)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+```
+
+## 📋 Checklist Antes de Publicar
+
+- [x] Remover arquivo `.env` com credenciais
+- [x] Remover arquivos temporários
+- [x] `.gitignore` configurado
+- [x] `README.md` completo
+- [x] `DOCUMENTACAO.md` detalhada
+- [x] Código comentado
+- [x] Testes funcionando
+- [x] `requirements.txt` atualizado
+- [x] `.env.example` configurado
+- [x] `CONTRIBUTING.md` presente
+- [x] `CHANGELOG.md` presente
+- [x] CI/CD com GitHub Actions
+
+## 🎯 Comandos Git Úteis
+
+```bash
+# Ver histórico
+git log --oneline
+
+# Ver mudanças
+git status
+
+# Atualizar repositório
+git pull origin main
+
+# Criar nova branch para feature
+git checkout -b feature/nova-feature
+
+# Fazer commit
+git commit -m "Type: descrição"
+
+# Push de branch
+git push origin feature/nova-feature
+
+# Voltar a um commit anterior
+git revert HASH_DO_COMMIT
+
+# Ver diferenças
+git diff
+```
+
+## 📝 Convenção de Commits Recomendada
+
+```
+Add:      Nova feature
+Fix:      Correção de bug
+Docs:     Documentação
+Test:     Testes
+Refactor: Refatoração
+Style:    Formatação
+Chore:    Manutenção
+```
+
+Exemplos:
+```bash
+git commit -m "Add: nova função de tradução"
+git commit -m "Fix: erro ao reproduzir áudio"
+git commit -m "Docs: atualizar README"
+git commit -m "Test: adicionar testes para audio_recorder"
+```
+
+## 🔄 Fluxo de Trabalho no GitHub
+
+1. Fork do repositório
+2. Criar branch: `git checkout -b feature/nova-feature`
+3. Fazer alterações
+4. Commit: `git commit -m "Add: descrição"`
+5. Push: `git push origin feature/nova-feature`
+6. Abrir Pull Request no GitHub
+7. Revisão e merge
+
+## 🔐 Segurança no GitHub
+
+✅ Adicione ao `.gitignore`:
+- `.env` (credenciais)
+- `*.key` (chaves privadas)
+- `secrets/` (diretório de segredos)
+- `credentials/` (credenciais)
+
+✅ Nunca commite:
+- Senhas
+- Chaves de API
+- Tokens
+- Informações sensíveis
+
+## 🌟 Melhorias após Publicação
+
+### Adicionar LICENSE
+
+Crie arquivo `LICENSE` com:
+
+```
+MIT License
+
+Copyright (c) 2026 Seu Nome
+
+Permission is hereby granted...
+```
+
+Ou use o template do GitHub: Settings > License template
+
+### Adicionar Badges
+
+No README, adicione:
+
+```markdown
+![GitHub Stars](https://img.shields.io/github/stars/SEU_USUARIO/dio_voz)
+![GitHub Forks](https://img.shields.io/github/forks/SEU_USUARIO/dio_voz)
+![GitHub Issues](https://img.shields.io/github/issues/SEU_USUARIO/dio_voz)
+```
+
+### Habilitar Discussions
+
+Settings > Features > Discussions
+
+### Habilitar Wiki
+
+Settings > Features > Wiki
+
+### Configurar Templates
+
+Crie `.github/ISSUE_TEMPLATE/` para templates de issues
+
+## 📚 Recursos Úteis
+
+- [GitHub Guides](https://guides.github.com/)
+- [Git Documentation](https://git-scm.com/doc)
+- [GitHub Actions](https://github.com/features/actions)
+- [GitHub Pages](https://pages.github.com/)
+
+## ✅ Pronto!
+
+Seu projeto está publicado no GitHub! Compartilhe o link:
+
+```
+https://github.com/SEU_USUARIO/dio_voz
+```
+
+---
+
+**Parabéns! Seu projeto está no GitHub!** 🎉
