@@ -299,6 +299,6 @@ Se este projeto foi útil, considere deixar uma ⭐ no GitHub!
 
 ---
 
-**Desenvolvido com ❤️ para a Comunidade de Tecnologia**
+**Desenvolvido Por Patrick Lima para a Comunidade de Tecnologia**
 
 *Versão 1.0 - Fevereiro de 2026*
