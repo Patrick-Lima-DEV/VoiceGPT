@@ -88,6 +88,9 @@ dio_voz/
 ├── test_installation.py          # Teste de instalação
 │
 ├── DOCUMENTACAO.md               # Documentação completa
+├── SEGURANCA.md                  # Segurança e credenciais
+├── CONTRIBUTING.md               # Guia de contribuição
+├── CHANGELOG.md                  # Histórico de versões
 ├── requirements.txt              # Dependências
 ├── .env.example                  # Template de ambiente
 └── README.md                     # Este arquivo
@@ -188,10 +191,19 @@ DEBUG_MODE=False
 
 ## 🔐 Segurança
 
-- ✅ Chave de API em `.env` (nunca fazer commit)
-- ✅ Arquivo `.gitignore` configurado
-- ✅ Sem hardcoding de credenciais
-- ✅ Validação de entrada
+Este projeto implementa o padrão **OPÇÃO 3** para gerenciamento seguro de credenciais:
+
+- ✅ Chave de API em `.env.local` (nunca é commitado no Git)
+- ✅ Arquivo `.env.example` como template público
+- ✅ Arquivo `.gitignore` configurado para excluir `.env*`
+- ✅ Sem hardcoding de credenciais no código
+- ✅ Validação de entrada e saída
+
+**Importante:** Consulte [SEGURANCA.md](SEGURANCA.md) para detalhes completos sobre:
+- Como configurar `.env.local` localmente
+- Por que credenciais não são commitadas
+- Instruções para contribuidores
+- Uso com GitHub Actions (Secrets)
 
 ## 🆘 Troubleshooting
 
