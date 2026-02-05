@@ -1,7 +1,8 @@
 ╔════════════════════════════════════════════════════════════════╗
 ║                                                                ║
-║     🎉 DIO VOZ - SEGURANÇA IMPLEMENTADA COM SUCESSO! 🎉      ║
+║   🎉 DIO VOZ - PUBLICADO NO GITHUB COM SUCESSO! 🎉            ║
 ║                                                                ║
+║    Repository: github.com/Patrick-Lima-DEV/VoiceGPT          ║
 ║           OPÇÃO 3: .env.local + python-dotenv Pattern         ║
 ║                                                                ║
 ╚════════════════════════════════════════════════════════════════╝
